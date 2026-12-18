@@ -1,0 +1,47 @@
+body{
+    text-align: center;
+}
+#container{
+    width: 50%;
+    height:50%;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+#diceResult img{
+   width: 30%;
+   height:auto;
+   margin: auto;
+   text-align: center;
+}
+#submit{
+    background-color: blue;
+    color: white;
+    border:none;
+    cursor: pointer;
+    padding: 3% 4%;
+    border-radius: 6px 6px;
+}
+#submit:hover{
+    background-color: rgb(74, 74, 250);
+    border-radius: 10px 10px;
+}
+#submit:active{
+    background-color:rgb(102, 102, 102) ;
+    color: rgb(0, 0, 0);
+}
+#number{
+    width: 20%;
+}
+#result{
+    color: blue;
+    font-weight: bold;
+    padding: 10%;
+    font-size: 1.5em;
+}
+#heading{
+    font-size:3em;
+    padding: 10%;
+}
